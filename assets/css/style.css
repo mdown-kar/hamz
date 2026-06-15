@@ -1,0 +1,189 @@
+:root {
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+    --success: #16a34a;
+    --danger: #dc2626;
+    --bg: #f1f5f9;
+    --card: #ffffff;
+    --border: #e2e8f0;
+    --text: #1e293b;
+    --muted: #64748b;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+}
+
+/* --- Barre supérieure --- */
+.topbar {
+    background: var(--primary);
+    color: #fff;
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+.topbar h1 { font-size: 1.25rem; margin: 0; }
+.topbar nav a {
+    color: #dbeafe;
+    text-decoration: none;
+    margin-left: 1.25rem;
+    font-weight: 500;
+}
+.topbar nav a.active,
+.topbar nav a:hover { color: #fff; text-decoration: underline; }
+
+/* --- Hero (bannière enfants sport) --- */
+.hero {
+    position: relative;
+    max-width: 1200px;
+    margin: 1.5rem auto 0;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+.hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.hero-text {
+    position: absolute;
+    left: 1.5rem;
+    bottom: 1.2rem;
+    color: #fff;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+}
+.hero-text h2 { margin: 0 0 0.25rem; font-size: 1.6rem; }
+.hero-text p { margin: 0; font-weight: 500; }
+.hero-sm img { max-height: 170px; object-fit: cover; object-position: center 35%; }
+
+/* --- Conteneur --- */
+.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+h2 { margin-top: 0; }
+
+.badge {
+    background: var(--primary);
+    color: #fff;
+    border-radius: 999px;
+    padding: 0.1rem 0.6rem;
+    font-size: 0.85rem;
+    vertical-align: middle;
+}
+
+/* --- Alertes --- */
+.alert {
+    padding: 0.85rem 1rem;
+    border-radius: 8px;
+    margin-bottom: 1.25rem;
+}
+.alert ul { margin: 0; padding-left: 1.25rem; }
+.alert-success { background: #dcfce7; color: #166534; border: 1px solid #86efac; }
+.alert-error { background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; }
+
+/* --- Formulaire --- */
+form fieldset {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+    padding: 1.25rem 1.5rem;
+}
+legend { font-weight: 600; padding: 0 0.5rem; color: var(--primary-dark); }
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+}
+.field { display: flex; flex-direction: column; }
+.field-full { grid-column: 1 / -1; }
+.field label { font-weight: 500; margin-bottom: 0.35rem; font-size: 0.9rem; }
+.req { color: var(--danger); }
+
+input, select, textarea {
+    padding: 0.55rem 0.7rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-family: inherit;
+    background: #fff;
+}
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+input.invalid, select.invalid { border-color: var(--danger); }
+
+.actions { display: flex; gap: 0.75rem; }
+
+/* --- Boutons --- */
+.btn {
+    display: inline-block;
+    padding: 0.55rem 1.1rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: #fff;
+    color: var(--text);
+    text-decoration: none;
+    font-size: 0.9rem;
+    cursor: pointer;
+    font-family: inherit;
+}
+.btn:hover { background: #f8fafc; }
+.btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+.btn-primary:hover { background: var(--primary-dark); }
+.btn-success { background: var(--success); color: #fff; border-color: var(--success); }
+.btn-success:hover { filter: brightness(0.95); }
+.btn-danger { background: var(--danger); color: #fff; border-color: var(--danger); }
+.btn-danger:hover { filter: brightness(0.95); }
+.btn-sm { padding: 0.3rem 0.6rem; font-size: 0.8rem; }
+
+/* --- Barre d'outils --- */
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+}
+.search-form { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.search-form input[type=text] { min-width: 240px; }
+
+/* --- Tableau --- */
+.table-wrapper { overflow-x: auto; background: var(--card); border-radius: 12px; border: 1px solid var(--border); }
+.data-table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+.data-table th, .data-table td {
+    padding: 0.6rem 0.7rem;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+    white-space: nowrap;
+}
+.data-table thead th { background: #f8fafc; position: sticky; top: 0; }
+.data-table thead th a { color: var(--text); text-decoration: none; }
+.data-table thead th a:hover { color: var(--primary); }
+.data-table tbody tr:hover { background: #f8fafc; }
+.empty { text-align: center; color: var(--muted); padding: 2rem; }
+
+.thumb { width: 40px; height: 40px; object-fit: cover; border-radius: 6px; }
+.thumb-preview { width: 80px; margin-top: 0.5rem; border-radius: 6px; }
+.no-photo { color: var(--muted); }
+.docs a { display: inline-block; margin-right: 0.4rem; color: var(--primary); }
+.row-actions { display: flex; gap: 0.35rem; }
+
+/* --- Pagination --- */
+.pagination { display: flex; gap: 0.35rem; margin-top: 1.25rem; flex-wrap: wrap; }

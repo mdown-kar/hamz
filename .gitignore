@@ -1,0 +1,8 @@
+# Fichiers téléversés (générés à l'exécution) — garder la structure du dossier.
+uploads/*
+!uploads/.htaccess
+!uploads/index.html
+
+# Système
+Thumbs.db
+.DS_Store

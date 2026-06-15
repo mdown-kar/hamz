@@ -1,0 +1,13 @@
+# Sécurité du dossier d'upload :
+# empêche l'exécution de scripts PHP même si un fichier malveillant est déposé.
+
+php_flag engine off
+
+<FilesMatch "\.(php|phtml|php3|php4|php5|php7|phar|pl|py|cgi|asp|sh)$">
+    Require all denied
+</FilesMatch>
+
+# Autoriser uniquement la lecture des images et PDF.
+<FilesMatch "\.(jpe?g|png|pdf)$">
+    Require all granted
+</FilesMatch>

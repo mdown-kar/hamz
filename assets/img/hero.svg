@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Enfants faisant du sport">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#7dd3fc"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4ade80"/>
+      <stop offset="1" stop-color="#22c55e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ciel -->
+  <rect width="900" height="260" fill="url(#sky)"/>
+  <!-- soleil -->
+  <circle cx="800" cy="55" r="34" fill="#fde047"/>
+  <g stroke="#fde047" stroke-width="5" stroke-linecap="round">
+    <line x1="800" y1="3" x2="800" y2="-8"/>
+    <line x1="845" y1="20" x2="855" y2="12"/>
+    <line x1="858" y1="55" x2="872" y2="55"/>
+    <line x1="845" y1="90" x2="855" y2="98"/>
+  </g>
+  <!-- nuages -->
+  <g fill="#ffffff" opacity="0.9">
+    <ellipse cx="150" cy="50" rx="40" ry="20"/>
+    <ellipse cx="185" cy="55" rx="30" ry="16"/>
+    <ellipse cx="430" cy="40" rx="34" ry="17"/>
+    <ellipse cx="460" cy="45" rx="24" ry="13"/>
+  </g>
+
+  <!-- terrain -->
+  <rect y="190" width="900" height="70" fill="url(#grass)"/>
+  <line x1="0" y1="190" x2="900" y2="190" stroke="#ffffff" stroke-width="3" opacity="0.6"/>
+
+  <!-- enfant 1 : court (rouge) -->
+  <g transform="translate(120,120)">
+    <circle cx="0" cy="0" r="16" fill="#fcd9b6"/>
+    <path d="M-14,-8 a14,14 0 0 1 28,0 z" fill="#7c3aef"/>
+    <rect x="-12" y="16" width="24" height="34" rx="10" fill="#ef4444"/>
+    <line x1="-10" y1="22" x2="-26" y2="40" stroke="#fcd9b6" stroke-width="8" stroke-linecap="round"/>
+    <line x1="10" y1="22" x2="26" y2="10" stroke="#fcd9b6" stroke-width="8" stroke-linecap="round"/>
+    <line x1="-6" y1="50" x2="-18" y2="68" stroke="#1e3a8a" stroke-width="9" stroke-linecap="round"/>
+    <line x1="6" y1="50" x2="18" y2="66" stroke="#1e3a8a" stroke-width="9" stroke-linecap="round"/>
+  </g>
+
+  <!-- ballon de foot -->
+  <g transform="translate(300,210)">
+    <circle r="22" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+    <polygon points="0,-9 9,-2 5,9 -5,9 -9,-2" fill="#1f2937"/>
+  </g>
+
+  <!-- enfant 2 : tape ballon (bleu) -->
+  <g transform="translate(390,120)">
+    <circle cx="0" cy="0" r="16" fill="#f4c2a1"/>
+    <path d="M-14,-8 a14,14 0 0 1 28,0 z" fill="#0e7490"/>
+    <rect x="-12" y="16" width="24" height="34" rx="10" fill="#2563eb"/>
+    <line x1="10" y1="22" x2="28" y2="14" stroke="#f4c2a1" stroke-width="8" stroke-linecap="round"/>
+    <line x1="-10" y1="22" x2="-24" y2="30" stroke="#f4c2a1" stroke-width="8" stroke-linecap="round"/>
+    <line x1="-6" y1="50" x2="-20" y2="66" stroke="#1f2937" stroke-width="9" stroke-linecap="round"/>
+    <line x1="6" y1="50" x2="-78" y2="86" stroke="#1f2937" stroke-width="9" stroke-linecap="round"/>
+  </g>
+
+  <!-- enfant 3 : basket (vert) avec ballon -->
+  <g transform="translate(600,115)">
+    <circle cx="38" cy="-30" r="14" fill="#f97316"/>
+    <path d="M24,-30 h28 M38,-44 v28 M27,-40 a18,18 0 0 0 22,0" stroke="#9a3412" stroke-width="2" fill="none"/>
+    <circle cx="0" cy="0" r="16" fill="#fcd9b6"/>
+    <path d="M-14,-8 a14,14 0 0 1 28,0 z" fill="#166534"/>
+    <rect x="-12" y="16" width="24" height="34" rx="10" fill="#16a34a"/>
+    <line x1="10" y1="22" x2="30" y2="-18" stroke="#fcd9b6" stroke-width="8" stroke-linecap="round"/>
+    <line x1="-10" y1="22" x2="-26" y2="6" stroke="#fcd9b6" stroke-width="8" stroke-linecap="round"/>
+    <line x1="-6" y1="50" x2="-16" y2="70" stroke="#374151" stroke-width="9" stroke-linecap="round"/>
+    <line x1="6" y1="50" x2="18" y2="68" stroke="#374151" stroke-width="9" stroke-linecap="round"/>
+  </g>
+
+  <!-- enfant 4 : saut joie (jaune) -->
+  <g transform="translate(740,110)">
+    <circle cx="0" cy="0" r="15" fill="#f4c2a1"/>
+    <path d="M-13,-7 a13,13 0 0 1 26,0 z" fill="#b45309"/>
+    <rect x="-11" y="15" width="22" height="30" rx="9" fill="#eab308"/>
+    <line x1="9" y1="20" x2="22" y2="-2" stroke="#f4c2a1" stroke-width="7" stroke-linecap="round"/>
+    <line x1="-9" y1="20" x2="-22" y2="-2" stroke="#f4c2a1" stroke-width="7" stroke-linecap="round"/>
+    <line x1="-5" y1="45" x2="-14" y2="62" stroke="#7c2d12" stroke-width="8" stroke-linecap="round"/>
+    <line x1="5" y1="45" x2="14" y2="62" stroke="#7c2d12" stroke-width="8" stroke-linecap="round"/>
+  </g>
+</svg>
